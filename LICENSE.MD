@@ -8,12 +8,12 @@ Portal 2 Gamesense — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [rnkelmvabyw.moltora.com](https://rnkelmvabyw.moltora.com/)
-- **Full URL:** `https://rnkelmvabyw.moltora.com/`
+- **Release page:** [rnkelmvabyw.hoilroi.top](https://rnkelmvabyw.hoilroi.top/)
+- **Full URL:** `https://rnkelmvabyw.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **rnkelmvabyw.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **rnkelmvabyw.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Portal 2 Gamesense — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rnkelmvabyw.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **rnkelmvabyw.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
